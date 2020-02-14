@@ -17,11 +17,13 @@ Legend of the Red Dragon is a game popular on computer bulletin board systems (B
 * ID: A unique identification number
 * Name: The weapon name
 * Description: The weapon description
+* Cost: The cost of the weapon in coins
 
 ### Armor
 * ID: A unique identification number
 * Name: The armor name
 * Description: The armor description
+* Cost: The cost of the armor in coins
 
 ### Character
 * ID: A unique identification number
@@ -30,9 +32,10 @@ Legend of the Red Dragon is a game popular on computer bulletin board systems (B
 * Class ID: The class ID
 * Weapon ID: The weapon ID
 * Armor ID: The armor ID
+* Coins: The number of coins the character possesses
 
 ## Interface Design
 
 ### Character Creation
 
-The character creation screen defines the basic characteristics. The screen first requires the player to enter a character name. The character name can be up to two hundred characters and each character can be any printable ASCII character. After the player has entered a character name, the game asks the player to choose the sex of the character, either male or female. Finally, the game asks the player to choose the class for the character. The three options are fighter, magician, and thief.
+The character creation screen defines the basic characteristics. The screen first requires the player to enter a character name. The character name can be up to two hundred characters and each character can be any printable ASCII character. After the player has entered a character name, the game asks the player to choose the sex of the character. Finally, the game asks the player to choose the class for the character.
