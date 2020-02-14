@@ -4,32 +4,32 @@ Legend of the Red Dragon is a game popular on computer bulletin board systems (B
 ## Data Design
 
 ### Sex
-ID: A unique identification number
-Name: The sex name
-Description: The sex description
+* ID: A unique identification number
+* Name: The sex name
+* Description: The sex description
 
 ### Class
-ID: A unique identification number
-Name: The class name
-Description: The class description
+* ID: A unique identification number
+* Name: The class name
+* Description: The class description
 
 ### Weapon
-ID: A unique identification number
-Name: The weapon name
-Description: The weapon description
+* ID: A unique identification number
+* Name: The weapon name
+* Description: The weapon description
 
 ### Armor
-ID: A unique identification number
-Name: The armor name
-Description: The armor description
+* ID: A unique identification number
+* Name: The armor name
+* Description: The armor description
 
 ### Character
-ID: A unique identification number
-Name: A 200 ASCII character string
-Sex ID: The sex ID
-Class ID: The class ID
-Weapon ID: The weapon ID
-Armor ID: The armor ID
+* ID: A unique identification number
+* Name: A 200 ASCII character string
+* Sex ID: The sex ID
+* Class ID: The class ID
+* Weapon ID: The weapon ID
+* Armor ID: The armor ID
 
 ## Interface Design
 
